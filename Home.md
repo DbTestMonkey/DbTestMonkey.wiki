@@ -10,9 +10,7 @@ Currently supported test frameworks:
 
 DbTestMonkey relies heavily on the [Fody](https://github.com/Fody/Fody) weavers NuGet package which coupled with the [Mono.Cecil](http://www.mono-project.com/docs/tools+libraries/libraries/Mono.Cecil/) library, allows DbTestMonkey to weave your tests with database setup/teardown code.
 
-***
 
 # Contents
 
-***
 * [IL Weaving](https://github.com/DbTestMonkey/DbTestMonkey/wiki/IL-Weaving)
