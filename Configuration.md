@@ -1,5 +1,3 @@
-# Configuration
-
 ## Sample Configuration
 
     <configSections>
