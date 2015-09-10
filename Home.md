@@ -14,3 +14,4 @@ DbTestMonkey relies heavily on the [Fody](https://github.com/Fody/Fody) weavers 
 # Contents
 
 * [IL Weaving](https://github.com/DbTestMonkey/DbTestMonkey/wiki/IL-Weaving)
+* [Configuration](https://github.com/DbTestMonkey/DbTestMonkey/wiki/Configuration)
