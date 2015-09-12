@@ -6,6 +6,7 @@ This attribute is designed to decorate the entire class in which you wish DbTest
 If no constructor arguments are passed into the constructor then it will fall back to using the DefaultDbProviderType defined in your app.config file.
 
 You may alternatively pass in a type of [IDatabaseProvider](https://github.com/DbTestMonkey/DbTestMonkey/blob/master/src/DbTestMonkey.Contracts/IDatabaseProvider.cs) to override the database provider that should be used within the class.
+
 **Note:** This data provider is ignored if you have set _deployDatabasesEachClass_ to false in the configuration.
 
 If a provider is specified to the attribute constructor, you may also specify zero or more database names which will be included in the list of databases to be set up before all the tests.
