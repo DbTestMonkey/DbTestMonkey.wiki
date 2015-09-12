@@ -29,6 +29,6 @@ You may specify the name of the database you wish to connect to with the propert
 
 ### Configuration
 
-If no constructor arguments are passed to the ConnectionAttribute then the app.config configuration will be inspected to see if any database elements have a connectionPropertyName that makes the name of the property.
+If no constructor arguments are passed to the ConnectionAttribute then the app.config configuration will be inspected to see if any database elements have a _connectionPropertyName_ that makes the name of the property.
 
 In either case the property will be populated with the correct type before any code in the test is executed.
