@@ -39,7 +39,7 @@
         </sqlServer>
     </dbTestMonkey>
 
-## Elements
+## Configuration Attributes
 ### Global
 
 _useParallelInitialisation_ - If true then the deployment of databases will occur in parallel for each provider.
