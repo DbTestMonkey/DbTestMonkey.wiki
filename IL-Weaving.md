@@ -1,6 +1,6 @@
 An important part of obscuring complex database test code from you is ensuring you don't have to write it! DbTestMonkey utilizes the [Fody](https://github.com/Fody/Fody) weavers NuGet package to perform this weaving.
 
-Sample XUnit fact (Pre-Weave):
+### Sample XUnit Fact (Pre-Weave):
 
     public class DataRepository_ImportSomeData_Tests
     {
@@ -32,7 +32,7 @@ Sample XUnit fact (Pre-Weave):
         }
     }
 
-Sample XUnit Fact (Post-Weave):
+### Sample XUnit Fact (Post-Weave):
 
     [Collection("56938805-47D3-447D-ADF1-CFAC0466B775")]
     public class DataRepository_ImportSomeData_Tests : IDisposable
