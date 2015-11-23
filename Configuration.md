@@ -28,8 +28,7 @@
         </global>
         <sqlServer 
             isLocalDbInstance="true"
-            localDbInstanceName="YourLocalDbInstanceName"
-            databaseFileStorePath="..\..\..\DbFileStore">
+            localDbInstanceName="YourLocalDbInstanceName">
             <databases>
                <database 
                   databaseName="TestDatabase1" 
