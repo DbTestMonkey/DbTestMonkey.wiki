@@ -60,5 +60,3 @@ _connectionPropertyName_ - This should match the name of the property in your te
 _dacpacFilePath_ - The relative or absolute path of the DACPAC which contains the schema and scripts related to this database.
 
 _executePostDeploymentScriptPerTest_ - If true then execute the post-deployment script after data has been purged before each test; if false then only execute the post-deployment script after setting the database up each class/collection.
-
-_rapidDeployDacpac_ (Experimental) - If true then attempt to deploy the DACPAC quickly by manually unpacking and executing scripts. This may cause some issues with complex schemas and will force disconnect any active connections to the database each time it is set up. If false then use the standard slow but reliable method of deploying the DACPAC.
